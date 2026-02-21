@@ -1,0 +1,6 @@
+
+*.exe
+*.out
+
+# OS
+.DS_Store
